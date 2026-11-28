@@ -474,7 +474,12 @@
     "nba401910046_GANADOR",
     "PROP_nba401910046",
     "nba401910047_HANDICAP",
-    "PROP_nba401910047"
+    "PROP_nba401910047",
+    "nba401910048_GANADOR",
+    "nba401910049_HANDICAP",
+    "PROP_nba401910048",
+    "MM_nba401910049",
+    "PROP_nba401910049"
    ],
    "liquidadas": [
     "PROP_nba401909981",
