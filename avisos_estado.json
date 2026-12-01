@@ -925,7 +925,8 @@
     "te186864_GANADOR",
     "te186902_GANADOR",
     "te186894_SET",
-    "te186897_SET"
+    "te186897_SET",
+    "te186872_GANADOR"
    ],
    "liquidadas": [
     "te187511_SETS",
@@ -985,7 +986,8 @@
     "te186904_SET",
     "te186900_SET",
     "te186871_GANADOR",
-    "te186864_GANADOR"
+    "te186864_GANADOR",
+    "te186902_GANADOR"
    ],
    "iniciado": true
   },
