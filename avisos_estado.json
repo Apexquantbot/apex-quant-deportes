@@ -878,7 +878,9 @@
     "nba401910069_GANADOR",
     "MM_nba401910068",
     "PROP_nba401910068",
-    "PROP_nba401910069"
+    "PROP_nba401910069",
+    "nba401910070_GANADOR",
+    "PROP_nba401910070"
    ],
    "iniciado": true
   },
@@ -1129,7 +1131,8 @@
     "nhl401892829_ML1",
     "nhl401892828_U65",
     "nhl401892830_V25O",
-    "nhl401892833_UT65"
+    "nhl401892833_UT65",
+    "nhl401892832_O55"
    ],
    "iniciado": true
   },
