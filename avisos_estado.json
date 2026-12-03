@@ -917,7 +917,9 @@
     "PROP_nba401910074",
     "MM_nba401910077",
     "PROP_nba401910077",
-    "nba401910077_HANDICAP"
+    "nba401910077_HANDICAP",
+    "PROP_nba401910076",
+    "nba401910076_PUNTOS"
    ],
    "iniciado": true
   },
