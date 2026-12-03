@@ -108,7 +108,8 @@
     "564763_1X2",
     "560663_GOLES",
     "560665_GOLES",
-    "560669_DOUBLE_CHANCE_X2"
+    "560669_DOUBLE_CHANCE_X2",
+    "560662_GOLES"
    ],
    "liquidadas": [
     "575367_BTTS",
@@ -586,7 +587,11 @@
     "MM_el143",
     "PROP_el143",
     "MM_el145",
-    "PROP_el145"
+    "PROP_el145",
+    "MM_el149",
+    "PROP_el149",
+    "MM_el148",
+    "PROP_el148"
    ],
    "liquidadas": [
     "PROP_nba401909981",
