@@ -1054,7 +1054,10 @@
     "nba401937100_HANDICAP",
     "nba401937102_HANDICAP",
     "MM_nba401937102",
-    "PROP_nba401937102"
+    "PROP_nba401937102",
+    "nba401937103_GANADOR",
+    "MM_nba401937103",
+    "PROP_nba401937103"
    ],
    "iniciado": true
   },
