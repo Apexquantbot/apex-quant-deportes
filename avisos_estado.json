@@ -702,7 +702,8 @@
     "PROP_nba401937115",
     "MM_nba401937116",
     "PROP_nba401937116",
-    "PROP_nba401937117"
+    "PROP_nba401937117",
+    "MM_nba401937117"
    ],
    "liquidadas": [
     "PROP_nba401909981",
@@ -1135,7 +1136,11 @@
     "PROP_el154",
     "PROP_nba401937109",
     "PROP_nba401938680",
-    "nba401938680_GANADOR"
+    "nba401938680_GANADOR",
+    "nba401937108_PUNTOS",
+    "PROP_nba401937107",
+    "MM_nba401937108",
+    "PROP_nba401937108"
    ],
    "iniciado": true
   },
@@ -1525,7 +1530,9 @@
     "nhl401892890_O55",
     "nhl401892891_ML1",
     "nhl401892892_U65",
-    "nhl401892893_ML1"
+    "nhl401892893_ML1",
+    "nhl401892900_O45",
+    "nhl401892894_O55"
    ],
    "iniciado": true
   },
