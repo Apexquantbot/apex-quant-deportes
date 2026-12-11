@@ -249,7 +249,8 @@
     "575414_1X2",
     "575415_1X2",
     "575422_GOLES",
-    "575317_1X2"
+    "575317_1X2",
+    "565888_GOLES"
    ],
    "iniciado": true
   },
@@ -1172,7 +1173,9 @@
     "MM_el156",
     "PROP_el156",
     "MM_el160",
-    "PROP_el160"
+    "PROP_el160",
+    "MM_el158",
+    "PROP_el158"
    ],
    "iniciado": true
   },
