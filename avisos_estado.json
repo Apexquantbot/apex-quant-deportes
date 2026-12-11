@@ -1144,7 +1144,10 @@
     "nba401937111_PUNTOS",
     "PROP_nba401937111",
     "nba401937110_HANDICAP",
-    "PROP_nba401937110"
+    "PROP_nba401937110",
+    "nba401938765_GANADOR",
+    "PROP_nba401937112",
+    "PROP_nba401938765"
    ],
    "iniciado": true
   },
