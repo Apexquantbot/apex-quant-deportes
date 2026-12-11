@@ -123,7 +123,8 @@
     "575414_1X2",
     "575415_1X2",
     "575422_GOLES",
-    "575317_1X2"
+    "575317_1X2",
+    "565888_GOLES"
    ],
    "liquidadas": [
     "575367_BTTS",
@@ -707,7 +708,9 @@
     "MM_el156",
     "PROP_el156",
     "MM_el160",
-    "PROP_el160"
+    "PROP_el160",
+    "MM_el158",
+    "PROP_el158"
    ],
    "liquidadas": [
     "PROP_nba401909981",
@@ -1161,7 +1164,9 @@
     "MM_nba401937115",
     "PROP_nba401937115",
     "PROP_nba401937117",
-    "MM_nba401937117"
+    "MM_nba401937117",
+    "MM_el156",
+    "PROP_el156"
    ],
    "iniciado": true
   },
