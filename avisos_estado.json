@@ -1203,7 +1203,9 @@
     "MM_nba401910090",
     "PROP_nba401910090",
     "nba401910091_GANADOR",
-    "PROP_nba401910091"
+    "PROP_nba401910091",
+    "nba401910092_PUNTOS",
+    "PROP_nba401910092"
    ],
    "iniciado": true
   },
@@ -1626,7 +1628,8 @@
     "nhl401892911_PL2+",
     "nhl401892917_PL1+",
     "nhl401892913_1X",
-    "nhl401892915_1X"
+    "nhl401892915_1X",
+    "nhl401892914_V25O"
    ],
    "iniciado": true
   },
