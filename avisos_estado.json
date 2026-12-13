@@ -1205,7 +1205,9 @@
     "nba401910091_GANADOR",
     "PROP_nba401910091",
     "nba401910092_PUNTOS",
-    "PROP_nba401910092"
+    "PROP_nba401910092",
+    "nba401910093_GANADOR",
+    "PROP_nba401910093"
    ],
    "iniciado": true
   },
