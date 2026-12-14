@@ -130,7 +130,9 @@
     "558494_DOUBLE_CHANCE_1X",
     "565884_1X2",
     "560685_1X2",
-    "558495_GOLES"
+    "558495_GOLES",
+    "564778_GOLES",
+    "560684_DOUBLE_CHANCE_1X"
    ],
    "liquidadas": [
     "575367_BTTS",
@@ -1437,7 +1439,8 @@
     "te187755_SET",
     "te187763_GANADOR",
     "te187768_SET",
-    "te187603_SET"
+    "te187603_SET",
+    "te187591_GANADOR"
    ],
    "iniciado": true
   },
