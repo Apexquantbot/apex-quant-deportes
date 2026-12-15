@@ -1269,7 +1269,9 @@
     "nba401910102_HANDICAP",
     "nba401910103_GANADOR",
     "MM_nba401910103",
-    "PROP_nba401910103"
+    "PROP_nba401910103",
+    "nba401910106_PUNTOS",
+    "PROP_nba401910106"
    ],
    "iniciado": true
   },
