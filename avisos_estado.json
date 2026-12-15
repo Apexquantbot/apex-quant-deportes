@@ -1271,7 +1271,11 @@
     "MM_nba401910103",
     "PROP_nba401910103",
     "nba401910106_PUNTOS",
-    "PROP_nba401910106"
+    "PROP_nba401910106",
+    "nba401910104_PUNTOS",
+    "nba401910105_PUNTOS",
+    "PROP_nba401910104",
+    "PROP_nba401910105"
    ],
    "iniciado": true
   },
