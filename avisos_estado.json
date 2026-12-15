@@ -782,7 +782,9 @@
     "MM_nba401910114",
     "PROP_nba401910114",
     "MM_el161",
-    "PROP_el161"
+    "PROP_el161",
+    "MM_el169",
+    "PROP_el169"
    ],
    "liquidadas": [
     "PROP_nba401909981",
@@ -1397,7 +1399,8 @@
     "te187603_SET",
     "te187591_GANADOR",
     "te187590_SET",
-    "te187596_SET"
+    "te187596_SET",
+    "te187592_SET"
    ],
    "liquidadas": [
     "te187511_SETS",
