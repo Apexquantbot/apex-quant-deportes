@@ -813,7 +813,14 @@
     "PROP_nba401910119",
     "MM_nba401910120",
     "PROP_nba401910120",
-    "PROP_nba401910121"
+    "PROP_nba401910121",
+    "nba401910120_HANDICAP",
+    "nba401910121_GANADOR",
+    "nba401910123_GANADOR",
+    "MM_nba401910122",
+    "PROP_nba401910122",
+    "MM_nba401910123",
+    "PROP_nba401910123"
    ],
    "liquidadas": [
     "PROP_nba401909981",
