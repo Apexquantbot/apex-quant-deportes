@@ -1339,7 +1339,9 @@
     "nba401910116_GANADOR",
     "PROP_nba401910116",
     "MM_el167",
-    "PROP_el167"
+    "PROP_el167",
+    "MM_el170",
+    "PROP_el170"
    ],
    "iniciado": true
   },
@@ -1553,7 +1555,8 @@
     "te187595_SET",
     "te187599_GANADOR",
     "te187594_SET",
-    "te187588_SET"
+    "te187588_SET",
+    "te187609_GANADOR"
    ],
    "iniciado": true
   },
