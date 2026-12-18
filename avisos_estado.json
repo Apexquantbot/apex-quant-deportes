@@ -1441,7 +1441,10 @@
     "MM_el176",
     "PROP_el176",
     "MM_el180",
-    "PROP_el180"
+    "PROP_el180",
+    "el179_HANDICAP",
+    "MM_el179",
+    "PROP_el179"
    ],
    "iniciado": true
   },
