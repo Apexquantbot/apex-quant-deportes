@@ -1419,7 +1419,9 @@
     "PROP_nba401910131",
     "nba401910131_HANDICAP",
     "PROP_nba401910130",
-    "nba401910130_HANDICAP"
+    "nba401910130_HANDICAP",
+    "nba401910132_GANADOR",
+    "PROP_nba401910132"
    ],
    "iniciado": true
   },
