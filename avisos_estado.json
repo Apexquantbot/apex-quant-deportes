@@ -1467,7 +1467,13 @@
     "PROP_el178",
     "PROP_nba401910133",
     "PROP_nba401910135",
-    "nba401910135_HANDICAP"
+    "nba401910135_HANDICAP",
+    "MM_nba401910139",
+    "PROP_nba401910139",
+    "nba401910139_GANADOR",
+    "nba401910136_PUNTOS",
+    "MM_nba401910136",
+    "PROP_nba401910136"
    ],
    "iniciado": true
   },
