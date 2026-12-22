@@ -890,8 +890,6 @@
     "PROP_el185"
    ],
    "liquidadas": [
-    "MM_el118",
-    "PROP_el118",
     "el119_HANDICAP",
     "MM_el119",
     "PROP_el119",
@@ -1489,7 +1487,9 @@
     "MM_el184",
     "PROP_el184",
     "MM_el183",
-    "PROP_el183"
+    "PROP_el183",
+    "MM_el185",
+    "PROP_el185"
    ],
    "iniciado": true
   },
