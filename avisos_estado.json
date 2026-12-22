@@ -890,10 +890,6 @@
     "PROP_el185"
    ],
    "liquidadas": [
-    "el114_PUNTOS",
-    "PROP_el116",
-    "MM_el115",
-    "PROP_el115",
     "MM_el114",
     "PROP_el114",
     "MM_el118",
@@ -1489,7 +1485,11 @@
     "PROP_nba401910167",
     "PROP_nba401910168",
     "MM_el181",
-    "PROP_el181"
+    "PROP_el181",
+    "MM_el182",
+    "PROP_el182",
+    "MM_el184",
+    "PROP_el184"
    ],
    "iniciado": true
   },
