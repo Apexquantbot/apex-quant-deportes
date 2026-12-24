@@ -890,11 +890,6 @@
     "PROP_nba401910186"
    ],
    "liquidadas": [
-    "nba401910012_PUNTOS",
-    "PROP_nba401910011",
-    "PROP_nba401910012",
-    "nba401910016_GANADOR",
-    "MM_nba401910014",
     "PROP_nba401910014",
     "MM_nba401910016",
     "PROP_nba401910016",
@@ -1489,7 +1484,12 @@
     "PROP_nba401910173",
     "nba401910177_HANDICAP",
     "MM_nba401910177",
-    "PROP_nba401910177"
+    "PROP_nba401910177",
+    "nba401910176_HANDICAP",
+    "PROP_nba401910176",
+    "PROP_nba401910178",
+    "MM_nba401910179",
+    "PROP_nba401910179"
    ],
    "iniciado": true
   },
