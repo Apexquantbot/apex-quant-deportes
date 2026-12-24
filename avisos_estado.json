@@ -890,8 +890,6 @@
     "PROP_nba401910186"
    ],
    "liquidadas": [
-    "PROP_nba401910014",
-    "MM_nba401910016",
     "PROP_nba401910016",
     "nba401910013_PUNTOS",
     "PROP_nba401910013",
@@ -1489,7 +1487,9 @@
     "PROP_nba401910176",
     "PROP_nba401910178",
     "MM_nba401910179",
-    "PROP_nba401910179"
+    "PROP_nba401910179",
+    "PROP_nba401910175",
+    "PROP_nba401910182"
    ],
    "iniciado": true
   },
