@@ -890,9 +890,6 @@
     "PROP_nba401909100"
    ],
    "liquidadas": [
-    "PROP_el121",
-    "MM_el124",
-    "PROP_el124",
     "MM_el123",
     "PROP_el123",
     "MM_el126",
@@ -1489,7 +1486,10 @@
     "MM_nba401910186",
     "PROP_nba401910186",
     "PROP_nba401909097",
-    "PROP_nba401909098"
+    "PROP_nba401909098",
+    "nba401909099_GANADOR",
+    "MM_nba401909099",
+    "PROP_nba401909099"
    ],
    "iniciado": true
   },
