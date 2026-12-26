@@ -300,7 +300,6 @@
   },
   "basket": {
    "vistas": [
-    "PROP_nba401910020",
     "PROP_nba401910021",
     "MM_nba401910022",
     "PROP_nba401910022",
@@ -899,11 +898,10 @@
     "PROP_nba401910189",
     "nba401910190_GANADOR",
     "PROP_nba401910190",
-    "PROP_nba401910191"
+    "PROP_nba401910191",
+    "nba401910191_PUNTOS"
    ],
    "liquidadas": [
-    "MM_el125",
-    "PROP_el125",
     "nba401910019_PUNTOS",
     "nba401910021_GANADOR",
     "MM_nba401910019",
@@ -1501,7 +1499,9 @@
     "PROP_nba401909100",
     "nba401909101_GANADOR",
     "PROP_nba401909101",
-    "PROP_nba401910187"
+    "PROP_nba401910187",
+    "nba401910188_PUNTOS",
+    "PROP_nba401910188"
    ],
    "iniciado": true
   },
