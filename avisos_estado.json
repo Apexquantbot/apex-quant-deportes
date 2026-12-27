@@ -304,9 +304,6 @@
   },
   "basket": {
    "vistas": [
-    "PROP_nba401909308",
-    "nba401909309_GANADOR",
-    "PROP_nba401909309",
     "MM_nba401909310",
     "PROP_nba401909310",
     "nba401909311_GANADOR",
@@ -903,7 +900,10 @@
     "PROP_nba401910199",
     "PROP_nba401910200",
     "PROP_nba401910201",
-    "PROP_nba401910202"
+    "PROP_nba401910202",
+    "nba401910203_HANDICAP",
+    "MM_nba401910203",
+    "PROP_nba401910203"
    ],
    "liquidadas": [
     "MM_el128",
