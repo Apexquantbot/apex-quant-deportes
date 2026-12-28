@@ -906,10 +906,6 @@
     "PROP_nba401910206"
    ],
    "liquidadas": [
-    "MM_nba401909305",
-    "PROP_nba401909305",
-    "PROP_nba401909307",
-    "nba401909306_PUNTOS",
     "nba401909308_PUNTOS",
     "PROP_nba401909306",
     "PROP_nba401909308",
@@ -1505,7 +1501,11 @@
     "nba401910196_HANDICAP",
     "PROP_nba401910196",
     "MM_nba401910199",
-    "PROP_nba401910199"
+    "PROP_nba401910199",
+    "PROP_nba401910197",
+    "MM_nba401910198",
+    "PROP_nba401910198",
+    "PROP_nba401910200"
    ],
    "iniciado": true
   },
@@ -2095,7 +2095,8 @@
     "nhl401893003_PL2+",
     "nhl401893002_L25O",
     "nhl401893005_ML2",
-    "nhl401893007_PL2+"
+    "nhl401893007_PL2+",
+    "nhl401893006_U65"
    ],
    "iniciado": true
   },
