@@ -300,7 +300,9 @@
     "560710_GOLES",
     "560707_DOUBLE_CHANCE_1X",
     "560706_GOLES",
-    "560703_DOUBLE_CHANCE_X2"
+    "560703_DOUBLE_CHANCE_X2",
+    "560716_DOUBLE_CHANCE_1X",
+    "560719_GOLES"
    ],
    "iniciado": true
   },
@@ -908,9 +910,6 @@
     "PROP_el195"
    ],
    "liquidadas": [
-    "nba401910030_GANADOR",
-    "PROP_nba401910030",
-    "nba401910031_PUNTOS",
     "MM_nba401910031",
     "PROP_nba401910031",
     "MM_nba401910033",
@@ -1507,7 +1506,10 @@
     "PROP_el193",
     "el191_PUNTOS",
     "MM_el191",
-    "PROP_el191"
+    "PROP_el191",
+    "el192_HANDICAP",
+    "MM_el192",
+    "PROP_el192"
    ],
    "iniciado": true
   },
