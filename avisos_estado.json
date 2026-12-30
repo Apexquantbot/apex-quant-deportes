@@ -910,8 +910,6 @@
     "PROP_nba401910219"
    ],
    "liquidadas": [
-    "nba401910032_HANDICAP",
-    "MM_nba401910032",
     "PROP_nba401910032",
     "MM_nba401910034",
     "PROP_nba401910034",
@@ -1509,7 +1507,9 @@
     "MM_el194",
     "PROP_el194",
     "MM_el195",
-    "PROP_el195"
+    "PROP_el195",
+    "PROP_nba401910212",
+    "nba401910212_PUNTOS"
    ],
    "iniciado": true
   },
