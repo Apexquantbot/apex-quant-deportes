@@ -308,8 +308,6 @@
   },
   "basket": {
    "vistas": [
-    "nba401910039_PUNTOS",
-    "MM_nba401910038",
     "PROP_nba401910038",
     "MM_nba401910039",
     "PROP_nba401910039",
@@ -907,7 +905,9 @@
     "PROP_nba401910216",
     "PROP_nba401910217",
     "MM_nba401910218",
-    "PROP_nba401910218"
+    "PROP_nba401910218",
+    "MM_nba401910219",
+    "PROP_nba401910219"
    ],
    "liquidadas": [
     "nba401910032_HANDICAP",
