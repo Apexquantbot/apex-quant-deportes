@@ -915,9 +915,6 @@
     "PROP_el200"
    ],
    "liquidadas": [
-    "PROP_nba401910040",
-    "nba401910039_PUNTOS",
-    "MM_nba401910039",
     "PROP_nba401910039",
     "nba401910041_HANDICAP",
     "PROP_nba401910041",
@@ -1514,7 +1511,10 @@
     "PROP_nba401910218",
     "MM_nba401910219",
     "PROP_nba401910219",
-    "tsdb2571851_GANADOR"
+    "tsdb2571851_GANADOR",
+    "tsdb2571852_GANADOR",
+    "MM_el197",
+    "PROP_el197"
    ],
    "iniciado": true
   },
