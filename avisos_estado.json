@@ -151,7 +151,10 @@
     "560706_GOLES",
     "560703_DOUBLE_CHANCE_X2",
     "560716_DOUBLE_CHANCE_1X",
-    "560719_GOLES"
+    "560719_GOLES",
+    "560715_GOLES",
+    "560717_DOUBLE_CHANCE_X2",
+    "560721_GOLES"
    ],
    "liquidadas": [
     "575367_BTTS",
@@ -308,8 +311,6 @@
   },
   "basket": {
    "vistas": [
-    "MM_nba401910043",
-    "PROP_nba401910043",
     "nba401910044_HANDICAP",
     "nba401910045_HANDICAP",
     "MM_nba401910044",
@@ -907,7 +908,9 @@
     "MM_el198",
     "PROP_el198",
     "MM_el196",
-    "PROP_el196"
+    "PROP_el196",
+    "MM_el199",
+    "PROP_el199"
    ],
    "liquidadas": [
     "MM_nba401910040",
