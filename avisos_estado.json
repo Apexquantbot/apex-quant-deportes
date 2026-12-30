@@ -311,14 +311,13 @@
     "560717_DOUBLE_CHANCE_X2",
     "560715_GOLES",
     "560721_GOLES",
-    "560718_GOLES"
+    "560718_GOLES",
+    "560714_GOLES"
    ],
    "iniciado": true
   },
   "basket": {
    "vistas": [
-    "MM_nba401910044",
-    "PROP_nba401910044",
     "MM_nba401910045",
     "PROP_nba401910045",
     "MM_el132",
@@ -916,7 +915,9 @@
     "MM_el199",
     "PROP_el199",
     "MM_el200",
-    "PROP_el200"
+    "PROP_el200",
+    "MM_nba401910220",
+    "PROP_nba401910220"
    ],
    "liquidadas": [
     "PROP_nba401910045",
