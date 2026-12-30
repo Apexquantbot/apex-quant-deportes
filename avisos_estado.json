@@ -318,7 +318,6 @@
   },
   "basket": {
    "vistas": [
-    "MM_nba401910045",
     "PROP_nba401910045",
     "MM_el132",
     "PROP_el132",
@@ -917,7 +916,8 @@
     "MM_el200",
     "PROP_el200",
     "MM_nba401910220",
-    "PROP_nba401910220"
+    "PROP_nba401910220",
+    "PROP_nba401910221"
    ],
    "liquidadas": [
     "PROP_nba401910045",
