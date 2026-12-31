@@ -920,10 +920,6 @@
     "PROP_nba401910231"
    ],
    "liquidadas": [
-    "el135_GANADOR",
-    "MM_el135",
-    "PROP_el135",
-    "MM_el136",
     "PROP_el136",
     "MM_el133",
     "PROP_el133",
@@ -1519,7 +1515,11 @@
     "MM_nba401910225",
     "PROP_nba401910225",
     "MM_nba401910226",
-    "PROP_nba401910226"
+    "PROP_nba401910226",
+    "MM_nba401910227",
+    "PROP_nba401910227",
+    "PROP_nba401910228",
+    "PROP_nba401910229"
    ],
    "iniciado": true
   },
@@ -1635,7 +1635,8 @@
     "te187604_SET",
     "te187612_SET",
     "te187616_SET",
-    "te187618_SET"
+    "te187618_SET",
+    "te188948_GANADOR"
    ],
    "liquidadas": [
     "te187511_SETS",
