@@ -920,7 +920,6 @@
     "PROP_nba401910225"
    ],
    "liquidadas": [
-    "PROP_nba401910044",
     "MM_el132",
     "PROP_el132",
     "MM_el131",
@@ -1519,7 +1518,8 @@
     "PROP_el200",
     "MM_nba401910220",
     "PROP_nba401910220",
-    "PROP_nba401910221"
+    "PROP_nba401910221",
+    "PROP_nba401910222"
    ],
    "iniciado": true
   },
@@ -2144,7 +2144,8 @@
     "nhl401893026_ML1",
     "nhl401893029_O55",
     "nhl401893030_U65",
-    "nhl401893031_1X"
+    "nhl401893031_1X",
+    "nhl401893032_V25O"
    ],
    "iniciado": true
   },
