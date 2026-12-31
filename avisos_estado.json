@@ -920,8 +920,6 @@
     "PROP_nba401910225"
    ],
    "liquidadas": [
-    "MM_el132",
-    "PROP_el132",
     "MM_el131",
     "PROP_el131",
     "el134_PUNTOS",
@@ -1519,7 +1517,9 @@
     "MM_nba401910220",
     "PROP_nba401910220",
     "PROP_nba401910221",
-    "PROP_nba401910222"
+    "PROP_nba401910222",
+    "MM_nba401910223",
+    "PROP_nba401910223"
    ],
    "iniciado": true
   },
