@@ -920,8 +920,6 @@
     "PROP_nba401910234"
    ],
    "liquidadas": [
-    "MM_el133",
-    "PROP_el133",
     "nba401909314_PUNTOS",
     "PROP_nba401909314",
     "nba401909315_HANDICAP",
@@ -1519,7 +1517,9 @@
     "PROP_nba401910227",
     "PROP_nba401910228",
     "PROP_nba401910229",
-    "PROP_nba401910230"
+    "PROP_nba401910230",
+    "MM_nba401910231",
+    "PROP_nba401910231"
    ],
    "iniciado": true
   },
@@ -1638,7 +1638,9 @@
     "te187618_SET",
     "te188948_GANADOR",
     "te188950_SET",
-    "te188956_GANADOR"
+    "te188956_GANADOR",
+    "te188954_SET",
+    "te188957_SET"
    ],
    "liquidadas": [
     "te187511_SETS",
@@ -1751,7 +1753,8 @@
     "te187604_SET",
     "te187612_SET",
     "te187616_SET",
-    "te187618_SET"
+    "te187618_SET",
+    "te188948_GANADOR"
    ],
    "iniciado": true
   },
