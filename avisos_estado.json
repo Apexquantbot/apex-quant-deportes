@@ -920,8 +920,6 @@
     "PROP_nba401910240"
    ],
    "liquidadas": [
-    "MM_el140",
-    "PROP_el140",
     "el138_GANADOR",
     "MM_el138",
     "PROP_el138",
@@ -1519,7 +1517,9 @@
     "nba401910232_HANDICAP",
     "PROP_nba401910234",
     "MM_nba401910235",
-    "PROP_nba401910235"
+    "PROP_nba401910235",
+    "MM_nba401910237",
+    "PROP_nba401910237"
    ],
    "iniciado": true
   },
