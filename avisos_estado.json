@@ -318,9 +318,6 @@
   },
   "basket": {
    "vistas": [
-    "PROP_nba401909317",
-    "nba401909318_GANADOR",
-    "MM_nba401909318",
     "PROP_nba401909318",
     "nba401909320_GANADOR",
     "MM_nba401909319",
@@ -917,7 +914,10 @@
     "PROP_nba401910237",
     "nba401910238_HANDICAP",
     "MM_nba401910238",
-    "PROP_nba401910238"
+    "PROP_nba401910238",
+    "nba401910239_HANDICAP",
+    "MM_nba401910239",
+    "PROP_nba401910239"
    ],
    "liquidadas": [
     "MM_el137",
@@ -1645,7 +1645,9 @@
     "te188983_SET",
     "te188986_SET",
     "te189006_GANADOR",
-    "te188988_SET"
+    "te188988_SET",
+    "te188960_SET",
+    "te189002_SET"
    ],
    "liquidadas": [
     "te187511_SETS",
